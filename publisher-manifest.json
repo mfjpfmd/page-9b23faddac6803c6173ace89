@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "69903dbf0f18cd41a4f2f7f5",
+  "owner": "mfjpfmd",
+  "repo": "page-9b23faddac6803c6173ace89",
+  "title": "小火箭节点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "9b23faddac6803c6173ace89",
+      "a": "小火箭节点",
+      "b": "",
+      "entity": "小火箭节点",
+      "brand": "小火箭节点",
+      "separator": "",
+      "path": "index.html",
+      "hash": "ab05761c12ea6f303f07ba56da46e5c4e70978877dc396d0db8376c3f346e680",
+      "content": {
+        "keyword1": "小火箭节点",
+        "keyword2": "",
+        "primary_entity": "小火箭节点",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "小火箭节点提供基础版、旗舰版、团队版套餐，月付/年付优惠。支持100GB-1000GB流量，多设备在线，流媒体解锁与IPLC游戏加速。专业客户端下载与官网服务。",
+          "AI_DESCRIPTION": "小火箭节点提供基础版、旗舰版、团队版套餐，月付/年付优惠。支持100GB-1000GB流量，多设备在线，流媒体解锁与IPLC游戏加速。专业客户端下载与官网服务。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        body { font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; background-color: #f8f9fa; color: #333; line-height: 1.6; margin: 0; padding: 0; }\n        header { background: linear-gradient(135deg, #6b46c1, #8b5cf6); color: white; padding: 2rem 0; text-align: center; }\n        h1 { font-size: 2.8rem; margin: 0; padding-top: 3rem; }\n        main { max-width: 1200px; margin: 0 auto; padding: 2rem; }\n        h2 { color: #6b46c1; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }\n        h3 { color: #4f46e5; }\n        ul { list-style: none; padding: 0; }\n        .plan-card { background: white; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); padding: 1.5rem; margin: 1rem 0; text-align: center; transition: transform 0.3s; }\n        .plan-card:hover { transform: translateY(-5px); }\n        .plan-card.featured { border: 3px solid #6b46c1; }\n        details { background: white; border: 1px solid #e2e8f0; border-radius: 8px; margin: 1rem 0; }\n        summary { padding: 1rem; font-weight: bold; cursor: pointer; }\n        details[open] summary { background: #f0e9ff; }\n        footer { background: #1e2937; color: white; text-align: center; padding: 2rem; }\n        @media (max-width: 768px) {\n            h1 { font-size: 2.2rem; }\n            .plan-card { margin: 0.5rem; }\n        }\n    </style>\n\n\n    <header>\n        <h1>小火箭节点</h1>\n        <p>专业VPN加速器 | 高速节点池 | 机场订阅</p>\n    </header>\n    <main>\n        <section>\n            <h2>品牌简介</h2>\n            <p>小火箭节点是一款专注于提供高速稳定VPN服务的品牌，致力于帮助用户突破地理限制，享受无障碍的网络体验。无论您是个人用户还是企业团队，我们都提供灵活的套餐选择和优质的售后支持。</p>\n        </section>\n        <section>\n            <h2>使用场景</h2>\n            <ul>\n                <li>• 全球流媒体平台解锁（如Netflix、YouTube）</li>\n                <li>• 游戏加速优化网络延迟</li>\n                <li>• 远程办公与文件安全传输</li>\n                <li>• 隐私保护与合规跨境访问</li>\n            </ul>\n        </section>\n        <section>\n            <h2>操作说明</h2>\n            <ol>\n                <li>访问官网下载最新客户端</li>\n                <li>注册账号并完成身份验证</li>\n                <li>选择推荐节点或手动选择线路</li>\n                <li>连接成功后即可使用加速服务</li>\n            </ol>\n        </section>\n        <section>\n            <h2>套餐选择</h2>\n            <div>\n                <div class=\"plan-card\">\n                    <h3>基础版</h3>\n                    <p>¥15/月</p>\n                    <p>按年付仅需 ¥150/年</p>\n                    <ul>\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                </div>\n                <div class=\"plan-card featured\">\n                    <h3>旗舰版</h3>\n                    <p>¥35/月</p>\n                    <p>按年付仅需 ¥350/年</p>\n                    <ul>\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                </div>\n                <div class=\"plan-card\">\n                    <h3>团队版</h3>\n                    <p>¥85/月</p>\n                    <p>按年付仅需 ¥850/年</p>\n                    <ul>\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                </div>\n            </div>\n        </section>\n        <section>\n            <h2>常见问题</h2>\n            <details>\n                <summary>1. 小火箭节点是什么？</summary>\n                小火箭节点是一款专业的VPN加速器，提供高速稳定的节点服务，帮助用户实现网络加速和内容解锁。</details>\n            <details>\n                <summary>2. 如何下载客户端？</summary>\n                请访问官网首页，点击下载按钮，选择适合您的操作系统下载安装。</details>\n            <details>\n                <summary>3. 年付 vs 月付有何不同？</summary>\n                年付可享受显著优惠，基础版年付仅 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。</details>\n            <details>\n                <summary>4. 支持哪些设备？</summary>\n                支持 Windows、macOS、iOS、Android 及路由器等主流设备，同时在线数量视套餐而定。</details>\n            <details>\n                <summary>5. 流量超出后怎么办？</summary>\n                超出流量后，部分套餐可能限速或需升级套餐。我们提供监控服务并支持定制。</details>\n        </section>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n    <footer>\n        <p>© 2024 小火箭节点 | 所有权利保留</p>\n        <p>友情链接：暂无 | 广告合作请联系客服</p>\n    </footer>\n\n",
+          "hash": "1fd0237fd0fadc4a41650b7f7a5f2383e8a2dfed3856708347344d6b4eeb4eda",
+          "seo": {
+            "title": "小火箭节点 - 高速VPN加速器 | 机场订阅 & 客户端下载",
+            "keywords": "小火箭节点,vpn加速器,机场订阅,高速节点,客户端下载,流媒体解锁,vpn套餐,加速器",
+            "description": "小火箭节点提供基础版、旗舰版、团队版套餐，月付/年付优惠。支持100GB-1000GB流量，多设备在线，流媒体解锁与IPLC游戏加速。专业客户端下载与官网服务。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fjxax.cn",
+    "host": "p-5114d4b7b5.fjxax.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "08be363b79ad26914c1ceacdbe1fc6d1dd3b0c016ee049ee7c6971876bea2cd4",
+    "sitemap.xml": "2ef674207cba3d92c87051959349b800aedd647ea6f8bee10a6f5f63aea3944c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "79d6ecbbbafc59ce71b4044d31491af898d2297693a35afb552b0101069fdf9c",
+    "robots.txt": "2cefb8ca469daa77e463eb0b0aa5ea9210cdaf58e05ccdf919333481e2c6449a",
+    "420d7b8f068317960cdcc43ce9bb4743.txt": "ba5fa89e6b45f1045889e359c2f703fe8809d1691eb8caa4cf0fa034da596d82"
+  },
+  "revision": "48173bc86e003e97bfbdf0bdbe80647566e446f5043ce76dffda6c9d6177f366"
+}
